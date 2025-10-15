@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inmobiliaris Quito</title>
+  <link rel="stylesheet" href="css/styless.css">
+</head>
+<body>
+  <header>
+    <h1>¿Quieres vender tu casa rápido y al mejor precio? <br> ¡Contáctanos, estaremos gustosos en atenderte!</h1>
+  </header>
+
+  <div class="container">
+    <h2>Formulario de Captación de Propiedad</h2>
+    <form action="https://formspree.io/f/xblzjzdd" method="POST">
+      <label for="nombre">Nombre del Vendedor</label>
+      <input type="text" id="nombre" name="nombre" required>
+
+      <label for="tipo">Tipo de Propiedad</label>
+      <select id="tipo" name="tipo" required>
+        <option value="">--Seleccione--</option>
+        <option value="Casa">Casa</option>
+        <option value="Departamento">Departamento</option>
+        <option value="Terreno">Terreno</option>
+      </select>
+
+      <label for="direccion">Dirección de la Propiedad</label>
+      <textarea id="direccion" name="direccion" required></textarea>
+
+      <label for="precio">Precio de la Propiedad</label>
+      <input type="number" id="precio" name="precio" required>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </div>
+</body>
+</html>
